@@ -1,0 +1,107 @@
+:root[data-theme="lavender"] {
+  --ink: #342742;
+  --muted: #665675;
+  --rose: #72518d;
+  --deep: #51366b;
+  --border: #d6c5de;
+  --glass: #fffaffcf;
+  --base: #f3eaf8;
+  --wash-1: #e8d5f1;
+  --wash-2: #d9d6f5;
+  --paper: #fbf4ff;
+  --field: #fffbff;
+  --soft: #eee2f4;
+  --art-light: #f4e8ff;
+  --art-middle: #ccb0e1;
+  --art-deep: #9474b9;
+  --seal-light: #a780c7;
+  --focus: #8051a0;
+}
+
+:root[data-theme="sage"] {
+  --ink: #27372a;
+  --muted: #4d6454;
+  --rose: #436c55;
+  --deep: #2c4b38;
+  --border: #bbcdbd;
+  --glass: #fcfff6cc;
+  --base: #f1f5e9;
+  --wash-1: #dce8ce;
+  --wash-2: #cedfd3;
+  --paper: #f6faed;
+  --field: #fcfff8;
+  --soft: #e4eddf;
+  --art-light: #f6ffe0;
+  --art-middle: #b7cda6;
+  --art-deep: #78997e;
+  --seal-light: #6a9677;
+  --focus: #517d5d;
+}
+
+:root[data-theme="ocean"] {
+  --ink: #203846;
+  --muted: #475f6e;
+  --rose: #356783;
+  --deep: #254d67;
+  --border: #b9cdd8;
+  --glass: #f6fdffcc;
+  --base: #edf7fa;
+  --wash-1: #d0e7f1;
+  --wash-2: #cddfea;
+  --paper: #f0faff;
+  --field: #f8fdff;
+  --soft: #dfedf4;
+  --art-light: #e2f8ff;
+  --art-middle: #9ac7d7;
+  --art-deep: #6895bb;
+  --seal-light: #649ab6;
+  --focus: #3e7593;
+}
+
+:root[data-theme="honey"] {
+  --ink: #50351f;
+  --muted: #73583b;
+  --rose: #915a2c;
+  --deep: #6d3f1e;
+  --border: #ddc29b;
+  --glass: #fffcf2cf;
+  --base: #fcf3dd;
+  --wash-1: #f7e2b6;
+  --wash-2: #f5d6b8;
+  --paper: #fffaea;
+  --field: #fffcf4;
+  --soft: #f6e6ca;
+  --art-light: #fff5ce;
+  --art-middle: #edce91;
+  --art-deep: #c6945c;
+  --seal-light: #b98045;
+  --focus: #94602e;
+}
+
+:root[data-theme="midnight"] {
+  color-scheme: dark;
+  --ink: #f8eaf5;
+  --muted: #dac8e0;
+  --rose: #e9acd0;
+  --deep: #f3bedb;
+  --border: #705c83;
+  --glass: #30263fdf;
+  --base: #1a1527;
+  --wash-1: #332846;
+  --wash-2: #33213e;
+  --paper: #322942;
+  --field: #251d34;
+  --soft: #443550;
+  --art-light: #7c5a91;
+  --art-middle: #4e3c6b;
+  --art-deep: #302747;
+  --seal-light: #a46c94;
+  --action-text: #321d33;
+  --overlay: #100c19b3;
+  --edge: #80699090;
+  --focus: #f1b6d7;
+}
+
+:root[data-theme="midnight"] .brand-mark { background: var(--field); }
+:root[data-theme="midnight"] .seal { background: radial-gradient(circle at 38% 30%, var(--seal-light), #624363 70%); }
+
