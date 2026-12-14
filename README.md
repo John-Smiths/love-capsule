@@ -15,7 +15,7 @@
 
 ## 快速开始
 
-[下载最新版完整 ZIP](https://github.com/John-Smiths/love-capsule/releases/latest/download/love-capsule.zip) · [所有版本](https://github.com/John-Smiths/love-capsule/releases)
+[下载 v0.1.0 完整 ZIP](https://github.com/John-Smiths/love-capsule/releases/download/v0.1.0/love-capsule.zip) · [所有版本](https://github.com/John-Smiths/love-capsule/releases)
 
 1. 安装 Python 3.11 或更新版本。克隆本仓库，或通过 GitHub 的 **Code → Download ZIP** 获取并解压源码。
 2. Windows 双击 `start.cmd`。macOS / Linux 在项目目录执行 `sh start.sh`。
@@ -63,6 +63,6 @@
 
 ## 许可证
 
-本项目自 **v0.1.1** 起采用[恋爱时间胶囊非商业许可](LICENSE)。允许非商业自用、自托管、修改、集成到其他产品，以及免费转发原版或修改版。转发时保留版权和许可全文。未经版权所有者书面允许，禁止收费销售、付费托管、集成到收费产品，以及通过广告、订阅等方式获利。软件按现状提供，作者在适用法律允许的最大范围内免除担保和责任。
+当前源码和当前发布的安装包使用 [PolyForm Noncommercial 1.0.0](LICENSE)，适用于个人使用、非商业修改、集成与分享，包含无担保和责任限制条款。转发时应提供许可全文或许可链接，并保留 [版权声明](NOTICE)。商业用途请联系版权人另行授权，具体范围以许可原文为准。
 
-此前发布的 [v0.1.0](https://github.com/John-Smiths/love-capsule/releases/tag/v0.1.0) 仍适用该版本随附的 MIT 许可证。
+此前附带 MIT 许可证分发的副本继续适用其随附的许可。
