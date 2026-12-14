@@ -1,45 +1,131 @@
-Love Capsule Noncommercial Software License 1.0
+# PolyForm Noncommercial License 1.0.0
 
-Copyright (c) 2026 John-Smiths
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
 
-1. Permission
-Subject to these terms, the copyright holder grants you a worldwide,
-royalty-free, nonexclusive copyright license to use, copy, host, modify,
-merge and integrate the software with other products, and to redistribute
-original or modified copies, including as part of another product. These
-permissions are granted solely for noncommercial purposes.
+## Acceptance
 
-2. Noncommercial use only
-A noncommercial purpose is one neither intended for nor directed toward
-commercial advantage or monetary compensation. You may not charge any fee
-or accept payment in exchange for a copy of the software, access to it, or
-hosting or services based on it. You may not use or distribute the software,
-its modifications, or an integration of it in a paid product or service, or
-monetize any of them through advertising, subscriptions, sponsorships tied
-to their use, or another revenue arrangement. Offering a copy or access for
-free does not permit a use intended to generate revenue or commercial
-advantage. Any such use requires separate written permission from the
-copyright holder.
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
 
-3. Redistribution
-If you redistribute the software or a substantial portion of it, including
-within a modification or another product, include this full license and the
-copyright notice above. Recipients receive permission for the covered
-software under these same terms. You may apply different terms to your own
-independent code, provided those terms do not grant commercial rights to
-the covered software. You are not required to publish your source code.
+## Copyright License
 
-4. Warranty and liability
-To the maximum extent permitted by applicable law, the software is provided
-as is and as available, without any express or implied warranty, including
-any warranty of merchantability, fitness for a particular purpose, or
-noninfringement. To the maximum extent permitted by applicable law, the
-authors and copyright holders are not liable for any claim, loss, or damages
-arising from or related to the software, its use, or this license, whether
-in contract, tort, or otherwise.
+The licensor grants you a copyright license for the
+software to do everything you might do with the software
+that would otherwise infringe the licensor's copyright
+in it for any permitted purpose.  However, you may
+only distribute the software according to [Distribution
+License](#distribution-license) and make changes or new works
+based on the software according to [Changes and New Works
+License](#changes-and-new-works-license).
 
-5. Scope
-These terms apply to software released under this license. They do not
-change licenses previously granted for earlier versions. Rights not
-expressly granted are reserved. Third-party components remain subject to
-their own license terms.
+## Distribution License
+
+The licensor grants you an additional copyright license
+to distribute copies of the software.  Your license
+to distribute covers distributing the software with
+changes and new works permitted by [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of
+the software from you also gets a copy of these terms or the
+URL for them above, as well as copies of any plain-text lines
+beginning with `Required Notice:` that the licensor provided
+with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to
+make changes and new works based on the software for any
+permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.
