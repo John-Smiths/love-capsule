@@ -15,6 +15,8 @@
 
 ## 快速开始
 
+[下载 v0.1.0 完整 ZIP](https://github.com/John-Smiths/love-capsule/releases/download/v0.1.0/love-capsule.zip) · [所有版本](https://github.com/John-Smiths/love-capsule/releases)
+
 1. 安装 Python 3.11 或更新版本。克隆本仓库，或通过 GitHub 的 **Code → Download ZIP** 获取并解压源码。
 2. Windows 双击 `start.cmd`。macOS / Linux 在项目目录执行 `sh start.sh`。
 3. 第一次启动时选择语言、网络协议、访问范围和端口，再设置两组密码。默认端口为 `520`，新安装默认仅本机可访问。
@@ -59,3 +61,6 @@
 
 正文、照片和留言在 SQLite 中加密保存，服务进程持有解密密钥。归档内的备份包含密钥，应和实际数据一样保管。部署到公网时请按部署文档通过 HTTPS 反向代理访问。
 
+## 许可证
+
+[MIT](LICENSE)
