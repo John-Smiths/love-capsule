@@ -1,0 +1,56 @@
+name: Tests and first release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -B -X utf8 -m unittest -v
+
+  release-v0-1-0:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: first-release-v0-1-0
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish v0.1.0 once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v0.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            exit 0
+          fi
+          git archive --format=zip --prefix=love-capsule/ --output=love-capsule.zip HEAD
+          gh release create v0.1.0 love-capsule.zip \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "恋爱时间胶囊 v0.1.0" \
+            --notes "首个版本。包含五种解锁方式、十五种界面语言、六套主题、IPv4/IPv6 双栈和备份恢复 CLI。解压 love-capsule.zip 后，Windows 运行 start.cmd，macOS / Linux 运行 sh start.sh。"
